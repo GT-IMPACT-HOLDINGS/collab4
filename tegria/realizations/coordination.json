@@ -2,14 +2,14 @@
   "open": {
     "id": "r-mybmlu12",
     "volumeRoot": "e9970044-af90-4028-b6aa-a2543022ecf8.osn",
-    "status": "building",
+    "status": "review",
     "realizedCommit": "35872d7393aabbde9ba4afc338701e9f2e31f947",
     "initiatingOwnerId": 320158033,
     "initiatingLogin": "dror-gt",
     "heartbeatAt": "2026-12-31T13:55:13.495Z",
-    "runId": null,
+    "runId": "mybmm15y_d01fe61e",
     "label": "r-mybmlu12",
-    "tag": null,
+    "tag": "tegria-realization-r-mybmlu12",
     "requiredOwners": [
       14766068
     ],
