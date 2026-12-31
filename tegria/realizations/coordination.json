@@ -1,10 +1,27 @@
 {
-  "open": null,
-  "offerHold": {
-    "sessionId": "s-mybrg2bt-o3q7le",
-    "ownerGithubId": 320158033,
-    "ownerLogin": "dror-gt",
-    "renewedAt": "2026-12-31T16:10:38.000Z"
+  "open": {
+    "id": "r-mybrgil0",
+    "volumeRoot": "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn",
+    "status": "building",
+    "realizedCommit": "",
+    "initiatingOwnerId": 320158033,
+    "initiatingLogin": "dror-gt",
+    "heartbeatAt": "2026-12-31T16:10:59.054Z",
+    "runId": null,
+    "label": "r-mybrgil0",
+    "tag": null,
+    "requiredOwners": [
+      320158033
+    ],
+    "requiredEvidence": [
+      {
+        "osnId": "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn",
+        "evidenceId": "ev.direct.screen_shot.1",
+        "ownerGithubId": 320158033
+      }
+    ],
+    "copyStatus": "none"
   },
+  "offerHold": null,
   "leases": []
 }
