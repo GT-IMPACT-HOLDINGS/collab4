@@ -1,5 +1,10 @@
 {
   "open": null,
-  "offerHold": null,
+  "offerHold": {
+    "sessionId": "s-mybqcbn6-dk31sb",
+    "ownerGithubId": 14766068,
+    "ownerLogin": "BrookesiaMicra",
+    "renewedAt": "2026-12-31T15:39:43.813Z"
+  },
   "leases": []
 }
