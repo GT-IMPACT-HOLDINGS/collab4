@@ -1,0 +1,16 @@
+id: 89a9e934-d9f2-41d6-aca8-9c193e81330c.osn
+title: Blue and Red HTML
+owner: dror-gt
+output_spec: An HTML document with blue and red colors rendered and defined in markup.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: The delivered HTML page displaying blue and red colors rendered in the viewport.
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 89a9e934-d9f2-41d6-aca8-9c193e81330c.osn
+owner_github_id: 320158033
