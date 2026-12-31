@@ -1,0 +1,18 @@
+{
+  "id": "r-mybmlu12",
+  "volumeRoot": "e9970044-af90-4028-b6aa-a2543022ecf8.osn",
+  "realizedCommit": "35872d7393aabbde9ba4afc338701e9f2e31f947",
+  "runId": "mybmm15y_d01fe61e",
+  "tag": "tegria-realization-r-mybmlu12",
+  "result": "happy",
+  "inventory": [
+    {
+      "path": "tegria/realizations/r-mybmlu12/evidences/e9970044-af90-4028-b6aa-a2543022ecf8.osn/ev.direct.screen_shot.1",
+      "sha256": "9031c41dce474e7ba128e7a9eb27f07e931900cffd5da640d456a1ee1717de38"
+    },
+    {
+      "path": "tegria/realizations/r-mybmlu12/artifact/index",
+      "sha256": "73d9abac22bf0703498c8fc86a269dc27c0f0f580c8999ffe7e594cb2f32f54e"
+    }
+  ]
+}
