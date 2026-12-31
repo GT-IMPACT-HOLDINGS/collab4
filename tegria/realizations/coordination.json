@@ -1,27 +1,5 @@
 {
-  "open": {
-    "id": "r-mybz2gzt",
-    "volumeRoot": "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn",
-    "status": "review",
-    "realizedCommit": "97f5943483357d69beafb3710d541005d1360ede",
-    "initiatingOwnerId": 320158033,
-    "initiatingLogin": "dror-gt",
-    "heartbeatAt": "2026-12-31T19:44:05.051Z",
-    "runId": "mybz2o7s_2bad6392",
-    "label": "r-mybz2gzt",
-    "tag": "tegria-realization-r-mybz2gzt",
-    "requiredOwners": [
-      320158033
-    ],
-    "requiredEvidence": [
-      {
-        "osnId": "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn",
-        "evidenceId": "ev.direct.screen_shot.1",
-        "ownerGithubId": 320158033
-      }
-    ],
-    "copyStatus": "none"
-  },
+  "open": null,
   "offerHold": null,
   "leases": []
 }
