@@ -1,5 +1,15 @@
 {
   "open": null,
   "offerHold": null,
-  "leases": []
+  "leases": [
+    {
+      "sessionId": "s-mybmjwfo-voyuu0",
+      "kind": "sync",
+      "ownerGithubId": 320158033,
+      "ownerLogin": "dror-gt",
+      "workingBranch": "tegria/osng-20261231t130649z-de05nz",
+      "preSessionCommit": "aa6143f54db201bfe5270192dc1b90d89cb6e23a",
+      "renewedAt": "2026-12-31T13:53:39.413Z"
+    }
+  ]
 }
