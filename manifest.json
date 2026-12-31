@@ -8,7 +8,9 @@
       "id": "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn",
       "path": "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn.yaml",
       "graph": {
-        "parent_osn_ids": [],
+        "parent_osn_ids": [
+          "e9970044-af90-4028-b6aa-a2543022ecf8.osn"
+        ],
         "child_osn_ids": [],
         "standard_ancestor_osn_ids": []
       }
@@ -18,7 +20,9 @@
       "path": "e9970044-af90-4028-b6aa-a2543022ecf8.osn.yaml",
       "graph": {
         "parent_osn_ids": [],
-        "child_osn_ids": [],
+        "child_osn_ids": [
+          "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn"
+        ],
         "standard_ancestor_osn_ids": []
       }
     }
