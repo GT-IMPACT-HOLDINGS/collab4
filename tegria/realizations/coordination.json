@@ -2,14 +2,14 @@
   "open": {
     "id": "r-mybuw7je",
     "volumeRoot": "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn",
-    "status": "building",
+    "status": "review",
     "realizedCommit": "97f5943483357d69beafb3710d541005d1360ede",
     "initiatingOwnerId": 320158033,
     "initiatingLogin": "dror-gt",
     "heartbeatAt": "2026-12-31T17:47:14.575Z",
-    "runId": null,
+    "runId": "mybuwfhv_210005a3",
     "label": "r-mybuw7je",
-    "tag": null,
+    "tag": "tegria-realization-r-mybuw7je",
     "requiredOwners": [
       320158033
     ],
