@@ -1,0 +1,18 @@
+id: e9970044-af90-4028-b6aa-a2543022ecf8.osn
+title: Simple Hello World HTML Page
+owner: BrookesiaMicra
+output_spec: >-
+  A valid HTML page displaying 'Hello World' as primary content, with minimal structure and no
+  external dependencies.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: The HTML body element containing the 'Hello World' text in the delivered index.html
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: e9970044-af90-4028-b6aa-a2543022ecf8.osn
+owner_github_id: 14766068
