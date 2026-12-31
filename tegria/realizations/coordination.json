@@ -2,14 +2,14 @@
   "open": {
     "id": "r-mybqcpyy",
     "volumeRoot": "e9970044-af90-4028-b6aa-a2543022ecf8.osn",
-    "status": "building",
+    "status": "review",
     "realizedCommit": "97f5943483357d69beafb3710d541005d1360ede",
     "initiatingOwnerId": 14766068,
     "initiatingLogin": "BrookesiaMicra",
     "heartbeatAt": "2026-12-31T15:40:06.824Z",
-    "runId": null,
+    "runId": "mybqcx8y_1b73e9ee",
     "label": "r-mybqcpyy",
-    "tag": null,
+    "tag": "tegria-realization-r-mybqcpyy",
     "requiredOwners": [
       14766068
     ],
