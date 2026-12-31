@@ -1,15 +1,5 @@
 {
   "open": null,
   "offerHold": null,
-  "leases": [
-    {
-      "sessionId": "s-mybqbx2g-f7l6f0",
-      "kind": "sync",
-      "ownerGithubId": 14766068,
-      "ownerLogin": "BrookesiaMicra",
-      "workingBranch": "tegria/osng-20261231t131421z-a7pqtv",
-      "preSessionCommit": "35872d7393aabbde9ba4afc338701e9f2e31f947",
-      "renewedAt": "2026-12-31T15:39:25.431Z"
-    }
-  ]
+  "leases": []
 }
