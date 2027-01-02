@@ -1,10 +1,33 @@
 {
-  "open": null,
-  "offerHold": {
-    "sessionId": "s-mye42see-6owayt",
-    "ownerGithubId": 14766068,
-    "ownerLogin": "BrookesiaMicra",
-    "renewedAt": "2027-01-02T07:39:46.288Z"
+  "open": {
+    "id": "r-mye431v4",
+    "volumeRoot": "e9970044-af90-4028-b6aa-a2543022ecf8.osn",
+    "status": "building",
+    "realizedCommit": "",
+    "initiatingOwnerId": 14766068,
+    "initiatingLogin": "BrookesiaMicra",
+    "heartbeatAt": "2027-01-02T07:39:58.499Z",
+    "runId": null,
+    "label": "r-mye431v4",
+    "tag": null,
+    "requiredOwners": [
+      14766068,
+      320158033
+    ],
+    "requiredEvidence": [
+      {
+        "osnId": "e9970044-af90-4028-b6aa-a2543022ecf8.osn",
+        "evidenceId": "ev.direct.screen_shot.1",
+        "ownerGithubId": 14766068
+      },
+      {
+        "osnId": "89a9e934-d9f2-41d6-aca8-9c193e81330c.osn",
+        "evidenceId": "ev.direct.screen_shot.1",
+        "ownerGithubId": 320158033
+      }
+    ],
+    "copyStatus": "none"
   },
+  "offerHold": null,
   "leases": []
 }
