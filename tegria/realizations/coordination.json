@@ -2,14 +2,14 @@
   "open": {
     "id": "r-mye431v4",
     "volumeRoot": "e9970044-af90-4028-b6aa-a2543022ecf8.osn",
-    "status": "building",
+    "status": "review",
     "realizedCommit": "943db75afc2026ab59e7cb24e037cc587f090116",
     "initiatingOwnerId": 14766068,
     "initiatingLogin": "BrookesiaMicra",
     "heartbeatAt": "2027-01-02T07:40:02.576Z",
-    "runId": null,
+    "runId": "mye4392g_b625d0ae",
     "label": "r-mye431v4",
-    "tag": null,
+    "tag": "tegria-realization-r-mye431v4",
     "requiredOwners": [
       14766068,
       320158033
