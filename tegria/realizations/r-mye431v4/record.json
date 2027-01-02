@@ -1,0 +1,22 @@
+{
+  "id": "r-mye431v4",
+  "volumeRoot": "e9970044-af90-4028-b6aa-a2543022ecf8.osn",
+  "realizedCommit": "943db75afc2026ab59e7cb24e037cc587f090116",
+  "runId": "mye4392g_b625d0ae",
+  "tag": "tegria-realization-r-mye431v4",
+  "result": "half-happy",
+  "inventory": [
+    {
+      "path": "tegria/realizations/r-mye431v4/evidences/e9970044-af90-4028-b6aa-a2543022ecf8.osn/ev.direct.screen_shot.1",
+      "sha256": "61b21fc8dc917d86ac8bbc1606e964fdd1c1ea68f1db4b288bf41b937a09954d"
+    },
+    {
+      "path": "tegria/realizations/r-mye431v4/evidences/89a9e934-d9f2-41d6-aca8-9c193e81330c.osn/ev.direct.screen_shot.1",
+      "sha256": "61b21fc8dc917d86ac8bbc1606e964fdd1c1ea68f1db4b288bf41b937a09954d"
+    },
+    {
+      "path": "tegria/realizations/r-mye431v4/artifact/index",
+      "sha256": "059cb21f824b059b0431bfb4710e889f285b857d174680ed604cb513187585ab"
+    }
+  ]
+}
